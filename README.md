@@ -88,12 +88,13 @@ The **21.5" iMac 4K (2017)**, **27" iMac 5K (2017)**, and **27" iMac 5K (2020)**
 ## How It Works (3 Steps)
 
 1. **Wire the two Macs together:** Run a Thunderbolt 3/4 or USB4 cable straight between them. (On an M4 / M4 Pro Mac mini or Max-chip Mac Studio, use the rear Thunderbolt ports.)
-2. **Install both apps:** [DispMiniSender](https://dispmini.app/download/sender) on the Mac mini/MacBook, [DispMini](https://dispmini.app/download/receiver) on the iMac (its download is called DispMiniReceiver).
-3. **Pair and approve once, start at login:** The first time the Macs connect over the cable, click **Allow** on the iMac to pair them. Allow Screen Recording, and Local Network on macOS 15 or later (plus Accessibility on the Mac mini if sharing keyboard & mouse). Set both apps to start at login, and they connect automatically whenever the cable is plugged in.
+2. **Install both apps — you need both:** [DispMiniSender](https://dispmini.app/download/sender) (orange icon) on the Mac mini/MacBook, [DispMini](https://dispmini.app/download/receiver) (blue icon) on the iMac (its download is called DispMiniReceiver).
+3. **Pair and approve once, start at login:** The first time the Macs connect over the cable, click **Allow** on the iMac to pair them. Allow Screen Recording, and Local Network on macOS 15 or later (plus Accessibility on the Mac mini if sharing keyboard & mouse, called Device Control and Data Access on macOS 27). Set both apps to start at login, and they connect automatically whenever the cable is plugged in.
 
 ### Helpful Guides
 
-- 📖 **[Full Setup Guide](https://dispmini.app/setup-guide)** — Step-by-step installation, permissions, and daily shortcuts
+- 📖 **[Setup Guide](https://dispmini.app/setup-guide)** — Install both apps, allow permissions and pair, in about five minutes
+- ⚙️ **[Advanced Setup](https://dispmini.app/advanced-setup)** — Display arrangement, Wi-Fi and Ethernet, more than one Mac, connection status
 - 🔐 **[Log In After a Restart](https://dispmini.app/login-after-restart)** — Running a headless Mac mini (with or without FileVault)
 - 🖥️ **[Supported iMac Models](https://dispmini.app/imac-as-monitor)** — Compatibility details for 2017, 2019, and 2020 iMacs
 - ⚖️ **[Target Display Mode Alternatives](https://dispmini.app/target-display-mode-alternative)** — How DispMini compares with AirPlay, Luna Display, and Duet

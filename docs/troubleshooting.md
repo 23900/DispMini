@@ -2,7 +2,7 @@
 
 The troubleshooting guide is on the DispMini website: **[dispmini.app/troubleshooting](https://dispmini.app/troubleshooting)**
 
-It covers connection, picture, sound, keyboard and mouse, and restart problems. Start by checking the device's status dot in the Mac mini's menu bar; the setup guide [explains the colors](https://dispmini.app/setup-guide#check-your-connection).
+It covers connection, picture, sound, keyboard and mouse, and restart problems. Start by checking the device's status dot in the Mac mini's menu bar; advanced setup [explains the colors](https://dispmini.app/advanced-setup#check-your-connection).
 
 ## Common problems
 
