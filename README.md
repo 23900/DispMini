@@ -54,7 +54,7 @@
 - **Several Macs, one iMac:** Pair more than one Mac and choose which one to show from the iMac's waiting screen or settings.
 - **Sound through the iMac:** Audio travels with the picture (`Transmit audio` is on by default), playing through the iMac's built-in speakers.
 - **Switch back anytime:** DispMini lives on its own desktop Space on the iMac — swipe or press `Ctrl+←` / `Ctrl+→` to return to the iMac's own desktop whenever you like, or press `Ctrl+Option+Esc` to exit fullscreen.
-- **One-click updates:** Both apps tell you when a new version is out and install it with **Install and Relaunch**.
+- **One-click updates:** Both apps tell you when a new version is out and install it with **Install and Relaunch**. You can also update DispMini on the iMac from the Mac mini: click **Update Display** in DispMini Sender's **About**, without leaving fullscreen.
 
 ## Screenshots & Interface
 

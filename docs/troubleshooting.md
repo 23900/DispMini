@@ -12,6 +12,7 @@ It covers connection, picture, sound, keyboard and mouse, and restart problems. 
 - [There's no sound](https://dispmini.app/troubleshooting#theres-no-sound)
 - [The keyboard and mouse don't control the Mac mini](https://dispmini.app/troubleshooting#the-keyboard-and-mouse-dont-control-the-mac-mini)
 - [I can't exit fullscreen](https://dispmini.app/troubleshooting#i-cant-exit-fullscreen)
+- [Switching users on the Mac mini](https://dispmini.app/troubleshooting#switching-users-on-the-mac-mini)
 - [It doesn't start or reconnect after a restart](https://dispmini.app/troubleshooting#it-doesnt-start-or-reconnect-after-a-restart)
 - [Log in to a Mac mini with no monitor after a restart](https://dispmini.app/login-after-restart)
 
